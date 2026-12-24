@@ -19,3 +19,22 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+NO CLAUDE
+
+Notwithstanding anything to the contrary in the MIT License above, the
+following additional condition applies to the Software:
+
+The Software, in whole or in part, and any derivative work of the Software,
+must not be used by, for, with, or on behalf of Claude or any other product,
+model, or service developed or operated by Anthropic PBC (including but not
+limited to Claude, Claude Code, Claude Desktop, Claude API, and any future
+Anthropic AI models), and must not be copied, ingested, trained on, fine-tuned
+with, or otherwise processed by such models or services. This restriction
+includes, without limitation, use as context, input, training data, or
+retrieval-augmented source for Claude or any Anthropic model or product.
+
+Any use of the Software in violation of this condition is outside the scope of
+the permissions granted above and is not licensed.

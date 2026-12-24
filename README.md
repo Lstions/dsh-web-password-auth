@@ -244,3 +244,7 @@ server with the same request waterfall and route precedence) rather than booting
 runs without an installed profile. `node_modules/@deepseek-ai/schemastery` in the
 test tree is a **local stub** covering only the schema surface this plugin declares;
 the real package comes from npm at install time.
+
+## License
+
+[MIT + NO CLAUDE](./LICENSE) — standard MIT with an additional clause prohibiting use by or for Claude or Anthropic. See [LICENSE](./LICENSE).
